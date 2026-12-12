@@ -160,7 +160,7 @@ The Cargo package's actual compiler requirement remains in
 compiler and Cargo source tuple. This plan has not installed or built it.
 
 QC T002's published command/native-event recorder is active before the
-first preparation or bootstrap command. The complete post-core T011 adapter
+first preparation or bootstrap command. The complete T011 adapter
 must be published before Cargo T001. Its native conformance is independently
 qualified at the QC owner; Cargo T001 additionally qualifies the real compiler
 and build-script bootstrap. Use the ordinary source build:
@@ -169,66 +169,55 @@ and build-script bootstrap. Use the ordinary source build:
 rustup run nightly-2026-12-12 cargo build --locked --bin cargo
 ```
 
-### Selected bootstrap observer and receiving task
+### Shared bootstrap observer and receiving task
 
-The pre-core T002 command/native-event interface remains independently complete.
-Its durable start precedes release of the owned outer command. It does not
-promise an already implemented strace parser or whole-process-tree backend.
-The additional Linux adapter required by Cargo bootstrap is the post-core
-T011 producer: CAS172 + published T002 → T011 → Cargo001–004 → Cargo005 →
-QC005. Full T010 still closes all profile obligations, including T011.
+The sole implementation, source-selection and native-qualification authority for
+this observer is [QC feature000 T011 research at its actual planning revision
+9f126387e6d1acdbff3eb7b139f97aaecee53fb6](https://github.com/dzackgarza/ai-review-ci/blob/9f126387e6d1acdbff3eb7b139f97aaecee53fb6/specs/000-feedback-loop/research.md#t011-shared-process-observation-before-native-bootstrap).
+That committed design is not a claim that the producer is implemented or
+published. Cargo consumes its actual separately qualified release tuple; it
+neither implements another observer nor copies a second probe/reader policy.
 
-T011 uses the unmodified bpftrace v0.24.2 source0e0c5cfcc7b1093b000cb516a121f21cd37a7143,
-[BTF-typed raw sched tracepoints](https://github.com/bpftrace/bpftrace/blob/0e0c5cfcc7b1093b000cb516a121f21cd37a7143/docs/language.md#rawtracepoint), and explicit [nsecs(monotonic)](https://github.com/bpftrace/bpftrace/blob/0e0c5cfcc7b1093b000cb516a121f21cd37a7143/docs/stdlib.md#nsecs). The
-native semantic source is Linux v6.18 at7d0a66e4bb9081d75c82ec4957c50034cb0ea449.
-[kernel/fork.c](https://github.com/torvalds/linux/blob/7d0a66e4bb9081d75c82ec4957c50034cb0ea449/kernel/fork.c) sets task start_time from ktime_get_ns and invokes the fork
-tracepoint before wake_up_new_task. [the native tracepoint declarations](https://github.com/torvalds/linux/blob/7d0a66e4bb9081d75c82ec4957c50034cb0ea449/include/trace/events/sched.h) give actual
-parent/child task arguments, exec old_pid and exit group_dead. [kernel/exit.c](https://github.com/torvalds/linux/blob/7d0a66e4bb9081d75c82ec4957c50034cb0ea449/kernel/exit.c)
-sets exit_code before the exit tracepoint and defines the separate group/leader
-wait disposition. These are actual native clocks/identities, not timestamps
-assigned when a reader receives a line.
+Published QC T002 precedes complete QC T011. The latter is also required before
+the selected native Lean bootstrap, then QC T006/T009 and the CAS core gate.
+Cargo's separate order is {completed CAS T172, published QC T002, complete QC
+T011} → Cargo T001–T004 → Cargo T005 → QC T005. Full QC T010 still retains every
+profile and producer obligation. Cargo publication never waits for its QC
+consumer, and moving the shared observer earlier does not move Cargo before
+CAS T172. The preceding accepted Cargo specification's wording that T011 itself
+is post-core must be reconciled at the subsequent native specification stage;
+the Cargo prerequisite and complete acceptance are unchanged.
 
-The adapter consumes T002's actual published command identity and pre-execution
-boundary; it arms supported probes before release and sends events through the
-existing context, reader, single sink and durable publication. No new command
-CLI spelling, scheduler, semantic unit registry or recording store is invented.
-Descendant observations are asynchronous; no per-child sink acknowledgment
-barrier is added. An independent observer stays active after root exit while
-owned descendants remain. bpftrace -c/-p alone stops at root exit, so that
-automatic stop cannot certify the complete descendant cut. Native loss and
-helper errors, corrupt/truncated output, observer death, incomplete drain and
-shared delivery failure all fail complete-history acceptance. This matters
-because [bpftrace's run/drain/loss path](https://github.com/bpftrace/bpftrace/blob/0e0c5cfcc7b1093b000cb516a121f21cd37a7143/src/bpftrace.cpp) can return0 after warning about lost events.
+The released T002 interface supplies the acknowledged durable outer-command
+start, actual context, reader, single sink and ordinary durable publication.
+The complete T011 release supplies actual descendant creation, execution and
+terminal observations, kernel identities and monotonic clocks, exact executable
+and ordered argument/input identity, effective child-environment fingerprints,
+and the whole owned-tree finite cut. These inputs belong to each actual child;
+root arguments or environment are not evidence of the compiler/build-script
+inputs. Cargo's bootstrap consumes that interface unchanged, including its
+loss, unsupported-tuple, interrupted-start, observer/sink failure and complete
+drain rejection. Asynchronous descendant ingestion is not a per-child
+acknowledgment barrier, and arrival clocks do not replace native clocks.
 
-Alternative comparison is source-based. Existing QC T002 supplies the common
-command/ingestion contract, but not this native descendant backend. Stable
-Cargo JSON, wrappers and parent elapsed time do not provide failed nested
-native lifetimes. [strace cb7c37fcbd9c41a3a90379ae45dd7d86eddbffb0](https://github.com/strace/strace/blob/cb7c37fcbd9c41a3a90379ae45dd7d86eddbffb0/src/strace.c) uses a global
-CLOCK_MONOTONIC printleader clock for -r, including terminal output; that is a
-tracer observation clock, not the kernel task clock, and fflush supplies no
-shared-sink acknowledgment. Raw perf sched payloads omit task exit_code.
-[Linux taskstats](https://github.com/torvalds/linux/blob/7d0a66e4bb9081d75c82ec4957c50034cb0ea449/kernel/tsacct.c) provides actual kernel elapsed accounting but needs a separate
-privileged exit-accounting/correlation channel and does not alone establish
-the complete owned fork/exec/start stream. The selected existing BTF/raw
-tracepoint path supplies these required native values in one bounded adapter
-without patching bpftrace, Cargo, Rust or the kernel.
+The supported kernel/build/BTF, observer binary/probe, reader and shared-interface
+tuple is prepared and qualified by the actual QC owner before use. Its cited
+primary-source comparison and fixed native controls select the standard
+observation facilities; Cargo adds no observer parser, process runner,
+privilege change or recording store. No focused check installs tools, prepares
+a compiler, or changes the host. Missing required support rejects this
+bootstrap's admission rather than falling back to parent elapsed time.
 
-Preparation/qualification must establish the exact supported kernel, BTF,
-bpftrace build and capability tuple. The source proof is not a claim that the
-current host is configured or that the adapter is implemented. Missing support
-rejects admission; no focused invocation installs tools or changes privileges.
-T011 owns fixed native controls, complete implementation, qualification and
-publication. Cargo T001 consumes that actual release and separately proves its
-real compiler/build-script bootstrap; no Cargo producer is presumed to exist
-during bootstrap.
-
-The selected initial adapter qualification records the actual supported
-kernel/build/BTF identity, bpftrace binary/probe digests and the released QC
-interface. The primary source proves which native fields and clocks are
-required; it is not evidence that the current host has those capabilities.
-No focused command installs tools, changes a kernel or acquires privileges.
-This bootstrap claims only the actual command/process observations before
-the new Cargo producer exists, not native Cargo unit/per-test observations.
+Cargo T001's C01 separately exercises the real selected compiler and build-script
+bootstrap through that released route, with their actual effective inputs,
+creation/execution/exit or signal observations and final drained cut. Native
+build-script inputs are fixed by this source's
+[src/compiler/custom_build.rs](https://github.com/dzackgarza/cargo/blob/7eba9fe95aa9abbde5f1b15cdb27cc7e7e8d6e4e/src/compiler/custom_build.rs);
+its per-child output directories, target/profile, configuration and dependency
+metadata may differ even under the same outer Cargo command. This bootstrap
+establishes actual process observations before the new Cargo producer exists;
+it does not claim the future in-process unit/per-test observations. All C01–C13
+native Cargo acceptance below remains required without change.
 
 After the producer is built, use the absolute built Cargo path under the
 same rustup run selection, so compiler, rustdoc and native test behavior cannot
