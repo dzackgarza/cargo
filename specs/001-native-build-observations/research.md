@@ -17,7 +17,7 @@ history would duplicate the existing owners.
 This receiving work follows [cas-dsl T172](https://github.com/dzackgarza/cas-dsl/blob/main/specs/001-categorical-research-language/tasks.md#core-transport-gate)
 and consumes the published command/native-event recording contract from
 [ai-review-ci feedback T002](https://github.com/dzackgarza/ai-review-ci/blob/main/specs/000-feedback-loop/tasks.md)
-and its separately published post-core T011 Linux process-observer adapter.
+and its separately published complete T011 Linux process-observer adapter.
 T002 remains complete before the selected core and does not already contain
 that descendant backend. A separate Cargo implementer completes and publishes this producer before the
 separate QC implementer integrates the Rust profile at T005. Cargo publication
