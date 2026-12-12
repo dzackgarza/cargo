@@ -151,7 +151,7 @@ interval plus native case outcomes. Each keeps its native meaning.
   Fresh/unmatched observations produce no fabricated completed timing rows.
   Disabled and in-memory-only modes gain no file-logging prerequisite.
 - **FR-008:** Use QC T002's published recorder from the first preparation and
-  bootstrap command, and the separate complete post-core T011 Linux descendant
+  bootstrap command, and the separate complete T011 Linux descendant
   adapter before Cargo T001. Preserve its qualified kernel clocks/identities,
   native statuses, full owned tree/drain and loss rejection. Bootstrap process evidence is distinct from later native
   unit/per-test evidence. The selected exact compiler and real built producer
@@ -205,8 +205,11 @@ interval plus native case outcomes. Each keeps its native meaning.
 
 The initial release is the selected Linux x86_64 producer and dated nightly
 tuple fixed in the accepted design; this bounds qualification to an actual
-supported environment. QC T002 and the separately qualified post-core T011
+supported environment. QC T002 and the separately qualified complete T011
 adapter supply the existing shared observation route before preparation.
+The shared observer is qualified before the selected Lean bootstrap; only this
+Cargo receiving work is gated by CAS T172. Its implementation and publication
+remain exclusively at the QC owner.
 The shared feedback owner handles normalization and durable repository
 publication; this feature supplies native observations without a second
 history. The complete feature follows CAS T172, and its producer release
