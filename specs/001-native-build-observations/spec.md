@@ -37,22 +37,27 @@ unit still completes all required stories together.
 
 ### User story 2 — Receive observations while work is running (Priority: P1)
 
-A consumer can read a successfully acknowledged start while the controlled
-native work is still running. Normal and early-error finite cuts flush all
-delivered events or expose the actual observation failure.
+A consumer receives the required start acknowledgment from the independent
+writer before the dirty Job::run work call begins, then can read that start
+while the native work is running. Normal and early-error finite cuts flush
+all delivered events or expose the actual observation failure.
 
 **Why this priority:** History that appears only after shutdown cannot
 establish live delivery or preserve the required interrupted-work evidence.
 
 **Independent test:** Run C06–C08 against the real live-work, sink-failure and
-hard-kill controls. Observe the acknowledged start before releasing the work
-and inspect the actual finite cut or unmatched start afterward.
+hard-kill controls. C06 holds the independent writer before acceptance/flush
+and observes the native dirty-work entry marker: Job::run must not enter
+before the successful acknowledgment. Release the writer, require that entry
+and a readable start, then release the controlled work and inspect the actual
+finite cut. The enqueue-only implementation must fail this control.
 
 **Acceptance scenarios:**
 
-1. **Given** the live-work control, **when** the consumer observes its start
-   and later releases it, **then** the start was readable during execution
-   and the finite cut contains the complete delivered observations.
+1. **Given** C06's writer-delay and actual work-entry control, **when** the
+   writer has not acknowledged the start, **then** dirty Job::run has not
+   entered. After acknowledgment it enters, its start is readable during
+   execution, and the eventual finite cut contains all delivered observations.
 2. **Given** a real delivery failure or hard kill after a delivered start,
    **when** complete-history acceptance runs, **then** it rejects missing
    required delivery and retains the actual failure/unmatched start without
@@ -108,8 +113,11 @@ interval plus native case outcomes. Each keeps its native meaning.
   unit indexes, dependency relations, selected configuration and source tuple.
 - **FR-002:** Classify actual native freshness, distinguishing dirty worker
   entry and raw return/unwind from fresh queue-inline bookkeeping. Preserve
-  those native clocks before message delivery; distinguish dispatch, queue
-  receipt/policy, process boundaries and writer acknowledgment. Do not relabel a pre-execution Run notice as an
+  those actual monotonic clocks before message delivery, including observer
+  work and acknowledgment overhead within the entry/raw-end interval; do not
+  subtract that cost or replace either boundary with a delivery timestamp.
+  Distinguish dispatch, queue receipt/policy, process boundaries and writer
+  acknowledgment. Do not relabel a pre-execution Run notice as an
   observed operating-system exec event.
 - **FR-003:** Preserve raw native results, native policy disposition and the
   final invocation result independently, including worker panic, denied
@@ -121,16 +129,27 @@ interval plus native case outcomes. Each keeps its native meaning.
   or result.
 - **FR-005:** The existing observation delivery path must report checked
   serialization/channel/write/flush/shutdown outcomes and a finite cut.
-  Required start acknowledgment means independent-writer acceptance/flush,
-  not enqueue or a queue response that a fresh inline job must dispatch.
+  In required-delivery mode, successful independent-writer acceptance/flush
+  of the start must precede the existing dirty Job::run call. Enqueue is not
+  acknowledgment. C06's controlled writer delay and actual work-entry marker
+  must reject entry before acknowledgment. Fresh inline bookkeeping never
+  waits on a queue response that it must itself dispatch; the optional-observer
+  failure/continuation policy remains separate from native compiler results.
 - **FR-006:** A required start-delivery failure fails complete-history
   acceptance. Preserve optional-observer initialization/continuation behavior
   and actual native outcomes; unexecuted work remains unexecuted.
 - **FR-007:** When file logging is selected, reserve a fresh run filename
-  atomically through the existing invocation identity and file-logging interface. Resolve a
-  collision before publishing events. Never reopen another invocation's file.
-  Preserve workspace comparison and existing native unit indexes. Disabled
-  and in-memory-only modes do not gain file-logging prerequisites.
+  atomically through the existing invocation identity and file-logging interface.
+  Resolve collisions before publication without changing the actual invocation
+  timestamp; never reopen another invocation's file or manufacture time for
+  uniqueness. Preserve old/new RunId round-trip and report compatibility,
+  workspace comparison, native unit indexes and non-reserving read-only
+  workspace/session lookup. Other existing-file filesystem clients retain
+  their original semantics. C09 fixes a same-workspace/same-timestamp collision,
+  verifies both distinct logs retain that timestamp, round-trips old/new IDs
+  through the actual report reader, and checks lookup creates no file.
+  Fresh/unmatched observations produce no fabricated completed timing rows.
+  Disabled and in-memory-only modes gain no file-logging prerequisite.
 - **FR-008:** Use QC T002's published recorder from the first preparation and
   bootstrap command, and the separate complete post-core T011 Linux descendant
   adapter before Cargo T001. Preserve its qualified kernel clocks/identities,
@@ -170,7 +189,9 @@ interval plus native case outcomes. Each keeps its native meaning.
 ### Measurable outcomes
 
 - **SC-001:** C01–C10 establish the actual result, identity, clock, freshness,
-  failure and incremental delivery contracts through the native producer.
+  failure and incremental delivery contracts through the native producer,
+  including C06's acknowledgment-before-work control and C09's exact timestamp,
+  old/new report, read-only lookup and incomplete-row compatibility controls.
 - **SC-002:** C11–C12 and the specified native regression suites preserve
   original Rust/Cargo behavior and actual timing scope on the selected tuple.
 - **SC-003:** C13 succeeds on the exact release archive before handoff, and
