@@ -7,11 +7,11 @@ All implementation tasks below are unchecked. This planning contribution
 does not build, execute, install or publish a native producer.
 
 **Entry:** [cas-dsl T172](https://github.com/dzackgarza/cas-dsl/blob/75cc1460d60adcec746516592fb7342ccb143c7e/specs/001-categorical-research-language/tasks.md#core-transport-gate)
-and the published [ai-review-ci000 T002](https://github.com/dzackgarza/ai-review-ci/blob/b00993c863eca6a172d5da88dd3e5d0729c12d4c/specs/000-feedback-loop/tasks.md)
+and the published [ai-review-ci000 T002](https://github.com/dzackgarza/ai-review-ci/blob/55445ebcafa7b810de454460566b86a4a53d59df/specs/000-feedback-loop/tasks.md)
 command/native-event recording contract and its separately published complete
 T011 Linux descendant-process adapter. T011 may be completed before CAS T172
 for the Lean receiver; this Cargo unit still requires both released producers
-and CAS T172, exactly as its accepted specification requires. [QC000 T012](https://github.com/dzackgarza/ai-review-ci/blob/b00993c863eca6a172d5da88dd3e5d0729c12d4c/specs/000-feedback-loop/tasks.md)
+and CAS T172, exactly as its accepted specification requires. [QC000 T012](https://github.com/dzackgarza/ai-review-ci/blob/55445ebcafa7b810de454460566b86a4a53d59df/specs/000-feedback-loop/tasks.md)
 and Cargo T001–T004 are one complete joint qualification unit, with separate
 owner implementers. T012 is not an independently completed predecessor to
 Cargo T001. Its real shared interface and Cargo's actual native attachments
@@ -177,8 +177,8 @@ Neither case nor fixture recording waits for downstream QC005.
 
 ### One prepared case
 
-The actual [T012 receiving task](https://github.com/dzackgarza/ai-review-ci/blob/b00993c863eca6a172d5da88dd3e5d0729c12d4c/specs/000-feedback-loop/tasks.md) and its
-[canonical public contract](https://github.com/dzackgarza/ai-review-ci/blob/b00993c863eca6a172d5da88dd3e5d0729c12d4c/specs/002-qc-contract/spec.md)
+The actual [T012 receiving task](https://github.com/dzackgarza/ai-review-ci/blob/55445ebcafa7b810de454460566b86a4a53d59df/specs/000-feedback-loop/tasks.md) and its
+[canonical public contract](https://github.com/dzackgarza/ai-review-ci/blob/55445ebcafa7b810de454460566b86a4a53d59df/specs/002-qc-contract/spec.md)
 fix the planned shared command below. The actual shared implementation and
 native attachment are present before use; their complete qualification/publication
 joins this unit's exit. A planning commit is no implemented capability. `--file`
@@ -591,7 +591,7 @@ report validator; `test-ci` remains the full milestone. The generic baseline
   repeats the real C02/C03/C05/C06/C07 compiler/script/freshness/live-delivery/
   interruption cases on the archive.
   **Publication acceptance:** the immutable tested source/archive tuple is
-  usable by the separate [QC000 T005 implementer](https://github.com/dzackgarza/ai-review-ci/blob/b00993c863eca6a172d5da88dd3e5d0729c12d4c/specs/000-feedback-loop/tasks.md).
+  usable by the separate [QC000 T005 implementer](https://github.com/dzackgarza/ai-review-ci/blob/55445ebcafa7b810de454460566b86a4a53d59df/specs/000-feedback-loop/tasks.md).
   Supply its exact native interface, version, compiler and checksums.
   This native release does not wait for that consuming task's completion.
   The consumer pins the released artifact and separately completes the
