@@ -68,9 +68,12 @@ For this pinned Cargo source, retain each actual native command and condition:
 Preserve the actual native matrix's tools, target and platform conditions, public
 network/container controls, smoke tests, docs, MSRV, formatting and other checks;
 the table fixes feature-sensitive rows and is not a replacement for that full
-workflow. No reqwest or powerset leg is inferred from the mere availability of
-a manifest feature. Keep default/curl in the initial producer, testsuite/library
-harness, full qualification, archive and fresh C13 provenance, alongside exact
+workflow. In addition, consume the central source-qualified valid-feature coverage
+required by the shared quality contract, including both actual transport paths and
+every compatible additive feature in its admitted maximal configurations; do not
+claim an arbitrary feature powerset. Keep ordinary default/curl in the initial
+producer, testsuite/library harness, release qualification, archive and fresh C13
+provenance, while separately identifying each additional qualified configuration, alongside exact
 source/compiler/profile/target/digests. A changed tuple requires its own complete
 central qualification. No Cargo dispatcher or prepared-libtest feature flag is
 introduced.
@@ -337,9 +340,12 @@ stream or as a waiver of a native result.
   panic and compile_fail/no_run/merged doctest distinctions. Reuse the native
   testsuite and existing process support. Wire the exact private preparation,
   shared focused delegation and complete fixed acceptance prescribed above.
-  Declare the exact root justfile feature export before shared Rust gates and
-  qualify the default/curl source, producer and both harnesses without enabling
-  all package features. Qualify the separately recorded driver/producer/harness identities and
+  Consume the independently published source-qualified central T012 Rust gates
+  through the ordinary root justfile delegation, with no consumer feature export,
+  suppression mode or fallback. Qualify the ordinary default/curl source, producer
+  and both harnesses as the initial release tuple; retain the complete valid-feature
+  coverage and source-native check matrix prescribed above. Qualify the separately
+  recorded driver/producer/harness identities and
   compile-time channel/sandbox eligibility before using them. Implement the
   first-invocation case/fixture attachments above at those existing macro/support
   owners before C01 or any affected case is first executed. Prepare the harness
