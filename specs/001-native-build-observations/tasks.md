@@ -15,13 +15,14 @@ and CAS T172, exactly as its accepted specification requires. The shared recorde
 the first setup/bootstrap/check. The separate QC Rust-profile implementer
 owns T005 in that repository and consumes Cargo's completed T005 below.
 
-## Executable focused and milestone commands
+## Prescribed private acceptance and focused feedback
 
 Use the actual T001-recorded absolute built Cargo as `CARGO_OBSERVATION_CARGO`,
 with the dated compiler selection from the accepted research. The pinned native
 [test guide](https://github.com/dzackgarza/cargo/blob/7eba9fe95aa9abbde5f1b15cdb27cc7e7e8d6e4e/doc/contrib/src/tests/running.md)
 and `tests/testsuite/main.rs` own the integration target and module selectors.
-For each exact testsuite selector named below, run
+For each exact testsuite selector named below, the private implementation-unit
+acceptance runs
 `rustup run nightly-2026-12-12 "$CARGO_OBSERVATION_CARGO" test --locked -p cargo --test testsuite -- SELECTOR --exact`.
 For the exact job_state panic selector use the same command with `--lib`
 instead of `--test testsuite`. `SELECTOR` is one literal fixed selector,
@@ -31,7 +32,27 @@ qualification. All setup/compiler/test descendants use the published QC route.
 Preparation, dependency installation and building a missing producer stay
 outside focused/hook checks. The full applicable native suite uses that same
 exact source/compiler tuple under its actual contributor policy at the
-explicit complete-unit milestone, not at every working-step hook.
+explicit complete-unit milestone. These command bodies are not permission for
+an agent to invoke private builds or suites directly. Reuse the existing
+private ai-review-ci/justfiles/rust.just _rust-build/_cargo-test/test-ci
+recipe conventions and the prescribed native
+selectors, with task acceptance and milestone publication owned by the native
+workflow. The public edit-loop entry may select one already prepared native
+case only, with no compilation or installation; the current ai-test-focus
+CLI has no Cargo runner. Do not add a local test dispatcher.
+
+The planning contribution itself uses its configured native commit/publication
+route. It does not execute these future acceptance commands or complete their
+implementation tasks.
+
+The private unit-commit acceptance recipe is the existing
+`just -f ~/ai-review-ci/justfiles/rust.just -d . _cargo-test`, on the exact
+prepared T001 compiler/Cargo environment; its native Cargo tests contain the
+fixed cases below. The private milestone/CI recipe is the same owner's
+`test-ci`, preserving the contributor-required native and quality checks.
+These are future implementation-boundary checks; the unchanged configured
+hook still owns this planning contribution. The two unit headings bind those
+same private recipes without introducing a task dispatcher.
 
 ## One complete native implementation unit
 
@@ -41,9 +62,11 @@ Paths: src/compiler/job_queue/job_state.rs, src/compiler/job_queue/job.rs, src/c
 
 This is one coupled implementation unit: fix the fixtures and actual native
 outcomes, complete the producer, then execute all required new native-event
-checks before the unit is marked complete. Ordinary working-step commits use
-the exact affected focused case below; the entire C01–C12/native-suite
-qualification remains a mandatory milestone outside focused checkpoint hooks. Bootstrap uses the already released
+checks before the unit is marked complete. The workflow lands this one
+complete unit only after the entire C01–C12/native-suite qualification passes
+at its private task/milestone boundary; no partial task closure or
+working-step commit precedes that acceptance. Focused feedback uses the one
+affected prepared case below. Bootstrap uses the already released
 shared command/process recorder and does not pretend the new Cargo producer
 exists. Complete the entire unit; no task is accepted as an incomplete event
 stream or as a waiver of a native result.
@@ -58,10 +81,17 @@ stream or as a waiver of a native result.
   testsuite and existing process support. Bootstrap with the actual published
   QC T002 route and separately published complete T011 Linux
   descendant-process tuple before the new producer exists. Consume the entire
-  released interface, including actual executable/ordered-argv/input and
-  effective-child-environment identities. Qualify the actual compiler/build-script
-  descendants, kernel clocks/statuses, loss rejection and finite drain against
-  fixed C01; then record the absolute built Cargo path, source digest,
+  released interface, including actual run/revision/toolchain/environment,
+  selected actual child input, cwd and ordered argv for build comparison.
+  Retain the published process-observation clock meanings separately from Cargo's
+  native clocks, original native launch errors and native output/descriptors. Qualify
+  the actual compiler/build-script descendants, measured intervals, native
+  exit/signal outcomes, incomplete-history rejection and eventual finite drain
+  against fixed C01. Complete history requires the actual final descendant/tree
+  and channel cut; native caller return does not wait for surviving descendants.
+  Preserve native wait/status/killpg and its original return budget, using the
+  shared reader's pending-history completion. Cargo's own FileLogger invocation
+  cut remains separate. Then record the absolute built Cargo path, source digest,
   rustc/rustdoc identities, target and selected interface.
   **After:** CAS T172 and published QC000 T002/T011.
   **Fixed checks:** C01 at
@@ -166,15 +196,17 @@ stream or as a waiver of a native result.
   `test::observation_native_results` and
   `test::observation_doctest_results` and the exact job_state native unwind
   selector above (run through the actual library-test owner).
-  **Working-step checks:** the one affected exact C01–C12 selector (T001:C01;
+  **Focused edit-loop feedback:** the one affected prepared exact C01–C12 selector (T001:C01;
   T002:C02 or its private panic boundary; T003:C06 or C09; T004:C11 or C12)
-  using the command above, warning-free source, rustfmt/spelling checks as
-  required by the contributor guide, and the configured fork hooks.
+  without a build or installation. The command forms above belong to private
+  acceptance. Preserve warning-free source, rustfmt/spelling checks as required
+  by the contributor guide and the configured shared/fork hooks.
   **Complete-unit/pre-publication milestone:** execute every C01–C12 selector,
   every named unchanged native regression and the full applicable Cargo suite
-  on that same tuple outside focused checkpoint hooks. The unit is not complete
-  until this entire qualification passes. Use no nonexistent
-  upstream Just recipe. Record every actual setup/build/test/nested
+  on that same tuple through its private native task/milestone acceptance. No
+  T001–T004 checkbox or commit closes before this entire qualification passes.
+  Reuse the private native/shared Rust recipes; invent no upstream recipe.
+  Record every actual setup/build/test/nested
   computation through the shared published route.
   **Acceptance:** the whole native observation contract passes together with
   unchanged native semantics. An outer wall-time, successful wrapper,
@@ -187,6 +219,10 @@ stream or as a waiver of a native result.
 
 Paths: .github/workflows/native-observations-release.yml, README.md, tests/testsuite/build_analysis.rs, :(glob)records/timing/**
 
+The same private _cargo-test task acceptance now includes the actual C13
+archive consumer supplied by T005; test-ci remains the complete publication
+milestone. Passing the earlier producer tests alone cannot close this unit.
+
 - [ ] T005 Publish the exact qualified fork source and Linux producer
   archive, with the existing licenses, source/compiler/interface provenance
   and content digests, through the fork-owned release workflow. Preserve the
@@ -195,7 +231,7 @@ Paths: .github/workflows/native-observations-release.yml, README.md, tests/tests
   the unpacked artifact explicitly using existing ProcessBuilder/test support;
   record that binary's digest and reject a rebuilt/substituted Cargo.
   **After:** complete T001–T004 and their actual full unit acceptance.
-  **Focused working-step check:**
+  **Focused edit-loop check on the prepared artifact:**
   `build_analysis::observation_release_identity` under the exact testsuite
   command above checks the actual archive digest/source/compiler/interface
   tuple and existing complete-unit qualification, rejecting a substituted

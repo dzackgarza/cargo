@@ -36,9 +36,17 @@ installation is performed by this planning change.
 QC T002 supplies the complete shared command/native-event recorder before
 any preparation or bootstrap. Separately completed QC T011 publishes the
 qualified Linux descendant-process adapter and its exact supported tuple.
-Consume that complete published interface, including actual kernel-selected
-executable, ordered argv and argument-input identity, effective child
-environment, native clocks/statuses, loss rejection and finite drain. QC is
+Consume that complete published interface: measured command/process intervals,
+actual parent/child relationships and native exit/signal outcomes, with the
+run/revision/toolchain/environment, selected input, cwd and ordered argv
+needed for build comparison. Use the declared actual child input fingerprints,
+not assumed root-environment equality. Preserve the published observation-clock
+meanings, original native launch errors and native output/descriptors. Retain
+incomplete-history rejection and the complete finite tree/channel drain before
+accepting complete history. A surviving descendant can finish after the native
+caller returns; consume the shared reader's eventual finite cut without adding
+a join, changing the native wait/status/killpg behavior or extending its return
+budget. Cargo's own finite FileLogger cut remains a distinct native obligation. QC is
 the sole adapter implementation and qualification owner; Cargo adds no probe,
 process observer, record schema or second history. The accepted [design](research.md)
 fixes that producer boundary. The complete shared producer may precede the
@@ -87,9 +95,22 @@ new event assertions. The bootstrap has its own actual command/process
 recording before this producer exists. This ordering avoids a circular
 requirement to use an unbuilt producer while retaining day-one evidence.
 
-Native quality checks follow the contributor guide: the exact affected native selector with the selected built Cargo is the working-step check; the unchanged complete C01–C12 qualification and full applicable Cargo suite are explicit pre-publication milestones outside focused checkpoint hooks. Preserve warning-free source, rustfmt and spelling checks, plus the configured fork hooks. Do not prescribe
-a nonexistent upstream Just recipe. The implementation unit owns those actual
-behavior checks; document checks do not replace them.
+Native quality checks follow the contributor guide and the existing private
+Rust build/test/CI convention in ai-review-ci/justfiles/rust.just
+(_rust-build, _cargo-test and test-ci). The exact commands in tasks.md are the bodies
+of the implementation unit's private acceptance, with the prepared recorded
+compiler/Cargo tuple. Preparation and full native suites remain private.
+Focused feedback selects one exact prepared native case; it neither compiles
+nor installs. The shared ai-test-focus CLI currently has no Cargo runner,
+so do not invent that option or a new dispatcher.
+
+The complete T001–T004 unit lands only after every C01–C12 case, named native
+regression and full applicable Cargo suite passes at its private task/milestone
+boundary. No intermediate checkbox or working-step commit closes part of that
+unit. Keep warning-free source, rustfmt/spelling and configured shared/fork
+checks. The separate T005 boundary requires the complete C13 archive check.
+This planning contribution uses its actual configured native hook; it runs no
+future product acceptance and changes no completed implementation status.
 
 ## Delivery and compatibility details
 
