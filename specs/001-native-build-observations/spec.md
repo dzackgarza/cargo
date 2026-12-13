@@ -152,8 +152,20 @@ interval plus native case outcomes. Each keeps its native meaning.
   Disabled and in-memory-only modes gain no file-logging prerequisite.
 - **FR-008:** Use QC T002's published recorder from the first preparation and
   bootstrap command, and the separate complete T011 Linux descendant
-  adapter before Cargo T001. Preserve its qualified kernel clocks/identities,
-  native statuses, full owned tree/drain and loss rejection. Bootstrap process evidence is distinct from later native
+  adapter before Cargo T001. Preserve its qualified command/process intervals,
+  actual parent/child context, native exit/signal outcomes, complete drain and
+  rejection of incomplete history. Retain the actual run/revision/toolchain,
+  selected actual child input, cwd and ordered argv needed for build comparison.
+  Associate compiler/build-script inputs with that actual child: OUT_DIR, HOST,
+  TARGET, PROFILE, OPT_LEVEL, DEBUG, NUM_JOBS, CARGO_ENCODED_RUSTFLAGS,
+  CARGO_CFG_*, CARGO_FEATURE_* and DEP_*; distinguish an unset value from an
+  empty value. A root environment alone does not establish those inputs.
+  Keep command intervals, descendant observations and Cargo's native
+  entry/return/unwind clocks distinct. Preserve the original launch OSError
+  type, errno and filename, native exit/signal result, output and inherited
+  descriptors. Complete the owned-tree and output-channel drain before
+  accepting the history; a missing required event or failed delivery cannot
+  qualify. Bootstrap process evidence is distinct from later native
   unit/per-test evidence. The selected exact compiler and real built producer
   must be used for native qualification.
 - **FR-009:** Preserve the existing native Rust/libtest/rustdoc semantics
