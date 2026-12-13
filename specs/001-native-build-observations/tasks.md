@@ -11,12 +11,13 @@ and the published [ai-review-ci000 T002](https://github.com/dzackgarza/ai-review
 command/native-event recording contract and its separately published complete
 T011 Linux descendant-process adapter. T011 may be completed before CAS T172
 for the Lean receiver; this Cargo unit still requires both released producers
-and CAS T172, exactly as its accepted specification requires. The complete
-[QC000 T012](https://github.com/dzackgarza/ai-review-ci/blob/b00993c863eca6a172d5da88dd3e5d0729c12d4c/specs/000-feedback-loop/tasks.md) prepared-libtest capability is also required before the first
-Cargo focused consumer; it is a post-T172 shared release and does not depend
-on QC005 or this Cargo producer. The shared recorder is used before
-the first setup/bootstrap/check. The separate QC Rust-profile implementer
-owns T005 in that repository and consumes Cargo's completed T005 below.
+and CAS T172, exactly as its accepted specification requires. [QC000 T012](https://github.com/dzackgarza/ai-review-ci/blob/b00993c863eca6a172d5da88dd3e5d0729c12d4c/specs/000-feedback-loop/tasks.md)
+and Cargo T001–T004 are one complete joint qualification unit, with separate
+owner implementers. T012 is not an independently completed predecessor to
+Cargo T001. Its real shared interface and Cargo's actual native attachments
+must exist before the first affected invocation; all required checks close
+the unit jointly. The published T002/T011 recorder observes the first setup,
+bootstrap and check. Downstream QC005 consumes Cargo's completed T005.
 
 ## Prescribed preparation, focused feedback and private acceptance
 
@@ -41,11 +42,13 @@ uses default-feature `cargo test -p cargo` and
 `CARGO_BUILD_WARNINGS=deny`. Retain its complete native suite, workspace and
 package-specific feature jobs; this selected Cargo tuple does not replace them.
 
-Before shared Rust acceptance, T001 consumes the complete independent QC T012
-central compatibility release. Eligibility is established by its reviewed native
-source/compiler/feature/CI contract, never by a consumer flag, path, repository
-label or local mode. Ordinary `just test-ci` and the existing delegated
-test/Clippy/CI owners select the centrally qualified complete native matrix.
+The QC implementer supplies T012's central compatibility correction within
+the complete joint unit. Eligibility follows its source/compiler/feature/CI
+contract, never a consumer flag, path, repository label or local mode. Source-only
+manifest/lock/feature selection may precede implementation. Actual native matrix
+qualification uses the instrumented candidate after the required T001–T003
+and shared observation paths exist, through ordinary `just test-ci` and the
+existing delegated test/Clippy/CI owners.
 There is no Cargo feature-policy export or caller override. Compatible ordinary
 callers retain their existing all-features checks; unqualified drift fails
 without silently falling back or skipping any check.
@@ -128,10 +131,10 @@ The private recipe supplies them before mandatory controls/full-suite execution.
 
 ### Case and fixture observations from the first invocation
 
-Before the first C01 or other affected case, T001 attaches the published QC T002
-native-event ingress at the existing Cargo test owners and prepares that actual
-instrumented harness. QC T012 registers its live libtest JSON source with the
-same reader before execution. It retains named dispatch, the native terminal
+Before the first C01, native HTTP/feature control or other affected case,
+T001 attaches the published QC T002 native-event ingress at the existing Cargo
+test owners and prepares that actual instrumented harness. T012's implemented
+live normalizer registers its libtest JSON source with the same reader before execution. It retains named dispatch, the native terminal
 outcome and the actual case `exec_time`; suite duration remains separate.
 The [pinned libtest](https://github.com/rust-lang/rust/blob/cb1dc3302d6e598161c726988f4a6257fe5f2a74/library/test/src/lib.rs)
 dispatches before the body, then measures the real body with `Instant`.
@@ -176,9 +179,10 @@ Neither case nor fixture recording waits for downstream QC005.
 
 The actual [T012 receiving task](https://github.com/dzackgarza/ai-review-ci/blob/b00993c863eca6a172d5da88dd3e5d0729c12d4c/specs/000-feedback-loop/tasks.md) and its
 [canonical public contract](https://github.com/dzackgarza/ai-review-ci/blob/b00993c863eca6a172d5da88dd3e5d0729c12d4c/specs/002-qc-contract/spec.md)
-supply the planned shared command below. Their implementation/publication is
-still a prerequisite; the task-bearing source is not an implemented release. Its `--file` records
-the existing .rs source; libtest's exact full case name performs selection.
+fix the planned shared command below. The actual shared implementation and
+native attachment are present before use; their complete qualification/publication
+joins this unit's exit. A planning commit is no implemented capability. `--file`
+records the existing .rs source; libtest's exact full case name performs selection.
 `CARGO_OBSERVATION_TESTSUITE` and `CARGO_OBSERVATION_LIBTEST`, their digests and
 the declared compiler/input tuple are the actual T001 preparation outputs,
 not guessed paths. A missing, changed or stale preparation fails before running;
@@ -232,10 +236,11 @@ T001 creates the ordinary private `_native-observations-accept` recipe and binds
 it to the complete T001–T004 unit's native task acceptance, with the unchanged
 configured Git hook separate. The recipe explicitly executes every fixed C01–C12
 selector, the new library panic selector and all five T004 jobserver selectors
-on the qualified harness/producer tuple, using the same released shared native
-report validator and command-recording owner. The full applicable native suite
-and shared Rust quality checks remain required via the existing `_cargo-test` /
-`test-ci` owners through the source-qualified central T012 compatibility release.
+on the actual instrumented harness/producer tuple, using T012's implemented
+shared native report validator and the published T002/T011 recording owner.
+The full native suite and shared Rust quality checks remain required via
+the existing `_cargo-test` / `test-ci` owners; T012's complete source-qualified
+coverage is accepted in this same joint unit.
 Use ordinary `just test-ci`; preserve the complete native CI and its package-specific feature checks; neither
 a generic all-features invocation nor omission of a quality check is acceptance. The generic `_cargo-test` recipe alone does not enforce this
 fixed set, artifact identity or archive input. Literal required selectors and
@@ -309,27 +314,39 @@ Cargo adds no JSON parser/runner. The concrete private publication recipe is
 `_native-observations-release-accept`, requiring its artifact inputs before C13. Both complete units retain the unchanged
 full milestone/CI checks and canonical `records/timing/**` output.
 
-## One complete native implementation unit
+## One complete joint implementation and qualification unit
 
-### Unit 1: T001, T002, T003, T004
+### Unit 1: Cargo T001, T002, T003, T004 and QC T012
 
-**Task acceptance:** `just _native-observations-accept` (private) before the
-workflow-owned complete-unit commit. **Milestone:** `just test-ci` (private),
-with the actual native full-suite requirements. Normal `test-commit`/`test-push`
-continue their central scoped checks in addition to this product acceptance.
+**Joint acceptance:** complete QC T012 acceptance at its existing owner, plus
+`just _native-observations-accept` (private) and `just test-ci` (private)
+with every native full-suite requirement at Cargo. Both owners' complete
+conjunction passes before either closes this unit or its implementation tasks.
+Normal `test-commit`/`test-push` retain their separate central scoped checks.
 
 Paths: justfile, README.md, crates/cargo-test-macro/src/lib.rs, crates/cargo-test-support/src/lib.rs, crates/cargo-test-support/src/paths.rs, tests/testsuite/utils/mod.rs, tests/testsuite/utils/ext.rs, src/compiler/job_queue/job_state.rs, src/compiler/job_queue/job.rs, src/compiler/job_queue/mod.rs, src/ops/cargo_compile/mod.rs, src/ops/cargo_test.rs, src/compiler/timings/mod.rs, src/compiler/custom_build.rs, src/util/log_message.rs, src/util/logger.rs, src/util/flock.rs, :(glob)src/ops/cargo_report/**, tests/testsuite/build_analysis.rs, tests/testsuite/timings.rs, tests/testsuite/build_script.rs, tests/testsuite/warning_override.rs, tests/testsuite/docscrape.rs, tests/testsuite/build.rs, tests/testsuite/test.rs, tests/testsuite/jobserver.rs, :(glob)records/timing/**
 
-This is one coupled implementation unit: fix the fixtures and actual native
-outcomes, complete the producer, then execute all required new native-event
-checks before the unit is marked complete. The workflow lands this one
-complete unit only after the entire C01–C12/native-suite qualification passes
-at its private task/milestone boundary; no partial task closure or
-working-step commit precedes that acceptance. Focused feedback uses the one
-affected prepared case below. Bootstrap uses the already released
-shared command/process recorder and does not pretend the new Cargo producer
-exists. Complete the entire unit; no task is accepted as an incomplete event
-stream or as a waiver of a native result.
+QC T012 and Cargo T001–T004 are one coupled complete unit, with distinct
+source owners and implementers. Published QC T002/T011 and CAS T172 are its
+external prerequisites. Source-only selection and actual process-recorded
+bootstrap may precede the new native producer. Implement the shared ingress,
+live normalizer and pure validator, then T001's real macro/support hooks;
+prepare their instrumented harness before any affected native case runs.
+Complete T002/T003 before their native-event conformance or the real Cargo
+feature qualification. Internal **After** clauses describe source/input order
+within this unit, never an independently completed checkbox or partial release.
+
+Qualify T012's complete prepared-libtest, live native-history and private-policy
+contract, including its independent small fixture, then its actual Cargo HTTP
+and full source-qualified maximal-feature/native-CI/quality checks on the
+instrumented candidate. Qualify every C01–C12/native regression, all five
+Make-present controls and full Cargo suites. Each fixture/helper/native path is
+installed before its first affected invocation; no outer-only initial run is
+qualified retrospectively. Preserve all source/compiler/feature/harness
+identities and actual native outcomes across the owners. The workflow lands
+this entire conjunction before either owner marks T012 or T001–T004 complete.
+Focused feedback still selects one prepared case; it cannot close a full unit.
+No additional task ID, recorder, runner or QC005 predecessor is introduced.
 
 - [ ] T001 Fix and qualify the exact source inputs, native control programs,
   native outcomes and bootstrap route. Use Cargo
@@ -340,9 +357,9 @@ stream or as a waiver of a native result.
   panic and compile_fail/no_run/merged doctest distinctions. Reuse the native
   testsuite and existing process support. Wire the exact private preparation,
   shared focused delegation and complete fixed acceptance prescribed above.
-  Consume the independently published source-qualified central T012 Rust gates
-  through the ordinary root justfile delegation, with no consumer feature export,
-  suppression mode or fallback. Qualify the ordinary default/curl source, producer
+  Integrate the QC owner's actual source-qualified T012 Rust gates within
+  this joint unit through ordinary root justfile delegation; no consumer
+  feature export, suppression mode or fallback grants eligibility. Qualify the ordinary default/curl source, producer
   and both harnesses as the initial release tuple; retain the complete valid-feature
   coverage and source-native check matrix prescribed above. Qualify the separately
   recorded driver/producer/harness identities and
@@ -372,7 +389,8 @@ stream or as a waiver of a native result.
   shared reader's pending-history completion. Cargo's own FileLogger invocation
   cut remains separate. Then record the absolute built Cargo path, source digest,
   rustc/rustdoc identities, target and selected interface.
-  **After:** CAS T172 and published QC000 T002/T011/T012.
+  **After:** CAS T172 and independently published QC000 T002/T011.
+  T012 is jointly qualified with this complete T001–T004 unit.
   **Fixed checks:** C01 at
   `tests/testsuite/build_analysis.rs::observation_bootstrap_provenance`;
   all other fixed case inputs are established before T002/T003. Extend C01's
@@ -491,7 +509,8 @@ stream or as a waiver of a native result.
   test failure at the outer command boundary. Reconcile the existing native
   report readers with the extended LogMessage/RunId interface, retaining old
   log reading and the exclusion of unexecuted fresh units from timing rows.
-  **After:** complete T001–T003.
+  **After:** the actual T001–T003 implementation and shared T012 paths are
+  present within this unit; their checkboxes remain open until joint acceptance.
   **Fixed checks:** all C01–C12 selectors, especially
   `test::observation_native_results` and
   `test::observation_doctest_results` and the exact job_state native unwind
@@ -503,11 +522,14 @@ stream or as a waiver of a native result.
   **Complete-unit/pre-publication milestone:** execute every C01–C12 selector,
   every named unchanged native regression and the full applicable Cargo suite
   on that same tuple through its private native task/milestone acceptance. No
-  T001–T004 checkbox or commit closes before this entire qualification passes.
-  The explicit private fixed-set recipe and unchanged native/shared Rust suite
-  gates must both pass under the declared default/curl policy, retaining every
-  original native CI/package-specific check. Do not attribute new enforcement to the baseline
-  generic recipe. Invent no upstream recipe.
+  T001–T004 or QC T012 checkbox closes before the whole joint conjunction passes.
+  The explicit private fixed-set recipe qualifies the declared default/curl
+  producer. Shared native/quality gates additionally qualify every centrally
+  admitted maximal feature configuration and original native CI/package row,
+  using distinct actual artifacts where required. Preserve all T012 selection,
+  live history, private-policy and failure controls. A small shared fixture
+  or default-only suite cannot substitute for actual Cargo feature/native checks.
+  Do not attribute new enforcement to the baseline recipe or invent an upstream recipe.
   Retain the T001 first-use attachments throughout the full qualification:
   record actual setup/build/test/nested work in the same history, preserve
   concurrent case and helper-thread association, and distinguish native child,
@@ -558,7 +580,8 @@ report validator; `test-ci` remains the full milestone. The generic baseline
   Bind archive path/digest, producer source/compiler/interface and harness
   identity as required private release inputs; missing/wrong/stale inputs fail
   before execution. A substituted digest or prepared source binary is rejected.
-  **After:** complete T001–T004 and their actual full unit acceptance.
+  **After:** the complete joint QC T012/Cargo T001–T004 acceptance and
+  publication of its actual shared interface; retain every C13 release check.
   **Focused edit-loop check on the prepared artifact:** the table's exact
   `build_analysis::observation_release_identity` invocation checks the actual
   archive/source/compiler/feature/interface tuple and qualification, rejecting the

@@ -6,9 +6,9 @@
 ## Outcome and existing owners
 
 Implement the complete native producer in the existing Cargo source owners, qualify it on actual
-native work and publish a tested immutable artifact. The five tasks in tasks.md are the sole
-completion authority. Their first four form one coupled implementation unit; the release task consumes
-that complete unit. No new orchestration layer or semantic event registry is required.
+native work and publish a tested immutable artifact. The five Cargo tasks in tasks.md remain the
+completion authority. QC T012 and Cargo T001–T004 form one complete joint qualification unit;
+Cargo T005 consumes that whole unit. Each owner retains its implementer and source responsibilities.
 
 Use src/compiler/job_queue/job_state.rs and job.rs for freshness-qualified native entry/raw return or
 unwind, job_queue/mod.rs for queue-inline/worker selection and policy, src/ops/cargo_compile/mod.rs
@@ -40,11 +40,11 @@ shared reader's eventual finite cut without adding a join, changing the native w
 behavior or extending its return budget. Cargo's own finite FileLogger cut remains a distinct native
 obligation. QC is the sole adapter implementation and qualification owner; Cargo adds no probe,
 process observer, record schema or second history. The accepted [design](research.md) fixes that
-producer boundary. The complete shared producer may precede the core for the Lean receiver; Cargo T001
-still requires CAS T172 and completed QC T002/T011 and the post-core T012 prepared-libtest
-release, which has no dependency on Cargo or QC005. Bootstrap makes no native Cargo unit/per-test
-claim before the Cargo producer exists. Every observed output uses the existing shared
-normalization/reader/publication route and canonical `records/timing/` scope.
+producer boundary. Published QC T002/T011 may precede the core for Lean; this Cargo unit still
+requires completed CAS T172. QC T012 is qualified jointly with Cargo T001–T004, not a completed
+predecessor. Bootstrap makes no native Cargo unit/per-test claim before its producer exists.
+Every observed output uses the existing shared normalization/reader/publication route and canonical
+`records/timing/` scope; neither owner waits for downstream QC005.
 
 ## Constitution check
 
@@ -53,20 +53,20 @@ source owners, complete fixed acceptance, shared recording from first execution 
 before its separate consumer. This plan satisfies those requirements without an exception. The
 existing LogMessage/RunId source and the accepted research's event and C01–C13 contracts remain
 authoritative; no duplicate data model or interface schema is introduced. The exact focused commands
-in tasks.md use Cargo's prepared native testsuite or library harness through that released shared
-entry. Performance has no new numeric target: preserve native behavior and measure the actual observer
+in tasks.md use Cargo's prepared native testsuite or library harness through the same shared
+entry in the coupled candidate. Performance has no new numeric target: preserve native behavior and measure the actual observer
 cost through the required shared history.
 
 ## Dependency order and implementers
 
 | Complete unit | Own tasks | Required producer | Receiving owner |
 | --- | --- | --- | --- |
-| Actual native producer and full native qualification | T001–T004 | CAS T172; published QC000 T002/T011 and complete post-core T012 | Cargo T005 |
-| Tested source/archive publication and fresh-binary conformance | T005 | Complete T001–T004 | Separate ai-review-ci000 T005 |
+| Joint native producer, prepared feedback and full feature/native qualification | Cargo T001–T004 and QC000 T012 | CAS T172; independently published QC000 T002/T011 | Cargo T005 |
+| Tested source/archive publication and fresh-binary conformance | Cargo T005 | Entire joint unit accepted on its exact tuples | Separate ai-review-ci000 T005 |
 
-A Cargo implementer owns these source and native checks. A separate QC implementer integrates the
-released profile. CargoT005 never waits for completed QC005; the consuming profile pins its actual
-producer revision. The [dependency graph](native-observations.dot) records this same order.
+The Cargo implementer owns native hooks/producer/checks; the QC implementer owns T012's shared
+interfaces, source-compatible coverage and checks. They close this unit jointly after every obligation
+passes. CargoT005 never waits for QC005. The [dependency graph](native-observations.dot) records completion edges.
 
 ## Predetermined native checks
 
@@ -78,10 +78,11 @@ changing their intended native outcomes. T001 qualifies actual Make; T004 execut
 jobserver inheritance/token/concurrency/warning cases with Make present at the private post-core tier.
 Missing-Make returns and an unqualified suite green prove none.
 
-At the implementation unit, first fix the input programs and their actual native outcomes, then
-implement the complete producer before executing its new event assertions. The bootstrap has its own
-actual command/process recording before this producer exists. This ordering avoids a circular
-requirement to use an unbuilt producer while retaining day-one evidence.
+Within the joint unit, source-only input/feature selection may precede construction. Published
+T002/T011 records bootstrap from its first command. Implement T012's real ingress/normalization and
+T001's native fixture hooks before preparing/executing any affected harness; implement T002/T003
+before native event conformance. Then qualify the complete candidate, including actual Cargo HTTP
+and feature checks. A small shared fixture cannot close Cargo-dependent T012 acceptance.
 
 T001 uses ordinary-default Cargo features (http-transport-curl) for private producer and harness
 preparation. Ordinary `just test-ci` consumes the complete source-qualified central QC T012 native
@@ -113,10 +114,10 @@ suite/receipt/process intervals. Pure report checking launches and records nothi
 retain those observations throughout full native/fresh-archive qualification; no QC005 gate,
 new collector or runner is introduced. Exact source owners and controls are fixed in tasks.md.
 
-The complete T001–T004 unit lands only after every C01–C12 case, named native regression and full
-applicable Cargo suite passes at its private task/milestone boundary. No intermediate checkbox or
-working-step commit closes part of that unit. Keep warning-free source, rustfmt/spelling and
-configured shared/fork checks. The separate T005 boundary requires the complete C13 archive check.
+The joint QC T012/Cargo T001–T004 unit lands only after every C01–C12 case, named native regression,
+Make-present control, full native suite and complete T012 prepared/native-history/feature/quality
+acceptance passes. No checkbox or working-step commit closes part of this unit. Retain rustfmt,
+spelling and configured checks. Separate T005 still requires the complete fresh C13 archive check.
 This planning contribution uses its actual configured native hook; it runs no future product
 acceptance and changes no completed implementation status.
 
