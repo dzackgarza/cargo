@@ -98,6 +98,17 @@ harness/producer build or installation. A case's intrinsic small fixture compila
 native behavior; build/install heavy cases and full qualification stay private. Reuse the same shared
 validator at private gates without importing the public deadline or adding a dispatcher.
 
+T001 installs the actual case/fixture attachment before C01 or any affected case first runs:
+the existing test macro establishes case context before paths::init_root; test-support observes
+ProjectBuilder/setup, test_env's real cold/reused initialization, Execs execution versus assertions,
+and existing helper-thread propagation. Preserve native TLS, captures, errors, mtimes and outcomes.
+QC T012 registers live native JSON with T002's same reader before public or private execution,
+without changing either native policy. Dispatch and completed helper observations are readable
+during a latched case; only its terminal result supplies the native exec_time, kept separate from
+suite/receipt/process intervals. Pure report checking launches and records nothing. T004/T005
+retain those observations throughout full native/fresh-archive qualification; no QC005 gate,
+new collector or runner is introduced. Exact source owners and controls are fixed in tasks.md.
+
 The complete T001–T004 unit lands only after every C01–C12 case, named native regression and full
 applicable Cargo suite passes at its private task/milestone boundary. No intermediate checkbox or
 working-step commit closes part of that unit. Keep warning-free source, rustfmt/spelling and

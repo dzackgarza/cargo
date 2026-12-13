@@ -75,6 +75,52 @@ the exact package and its recorded source/compiler/interface provenance. These
 are inputs to the fixed native fixtures, not a new product launcher or registry.
 The private recipe supplies them before mandatory controls/full-suite execution.
 
+### Case and fixture observations from the first invocation
+
+Before the first C01 or other affected case, T001 attaches the published QC T002
+native-event ingress at the existing Cargo test owners and prepares that actual
+instrumented harness. QC T012 registers its live libtest JSON source with the
+same reader before execution. It retains named dispatch, the native terminal
+outcome and the actual case `exec_time`; suite duration remains separate.
+The [pinned libtest](https://github.com/rust-lang/rust/blob/cb1dc3302d6e598161c726988f4a6257fe5f2a74/library/test/src/lib.rs)
+dispatches before the body, then measures the real body with `Instant`.
+A reader receipt interval is not that duration. Ignored, unentered, spawn-failed
+or interrupted cases receive no invented body duration or successful terminal.
+
+The source attachments are bounded by the exercised fixture operations:
+
+- In [cargo-test-macro](https://github.com/dzackgarza/cargo/blob/7eba9fe95aa9abbde5f1b15cdb27cc7e7e8d6e4e/crates/cargo-test-macro/src/lib.rs),
+  establish the common case context before the existing `paths::init_root`.
+  Bind the canonical module/function identity to the native JSON case name.
+  Retain `paths.rs`'s per-test identity, root cleanup/setup and guard cleanup;
+  no process-global current-case variable or thread-name inference is valid.
+- In existing `cargo-test-support/src/lib.rs`, observe actual
+  `ProjectBuilder::build`, its exercised file/symlink creation, and
+  `Project::from_template`/`change_file`/`assert_file` setup/update/check work.
+  Preserve deliberate fixture mtime backdating; it is not a duration.
+- Observe `TestEnvCommandExt::test_env` before its real cold
+  `rustup which rustc` query and path/home setup; retain the actual reused
+  `OnceLock` path without inventing another query. Apply only the published
+  common child context after ordinary cleanup where required; preserve all
+  native sandbox and channel semantics.
+- Observe `Execs::run`/`match_process`/`match_output` and the
+  `exec_with_output` bypass at actual entry/return-or-unwind. `run_output`
+  checks existing output and `build_command` only constructs a command:
+  neither fabricates execution. Preserve raw child outcome separately from
+  assertion outcome; an expected nonzero child can pass its assertions.
+  Preserve spawn errors, captures, panics and the existing `Execs` drop rule.
+- Carry the same case context at the existing `threaded_timeout` spawn;
+  its helper thread does not inherit the current per-test TLS automatically.
+  Retain actual wait/retry behavior and observe only entered work.
+
+These are native monotonic semantic intervals delivered through the released
+common ingress. QC T011 supplies subprocess lifetimes; do not relabel a Rust
+helper interval as child-body time or sum nested intervals as extra wall time.
+The Cargo process's existing `CARGO_LOG`/optional Chrome subscriber does not
+supply these test-support observations. Preserve that existing logging and the
+separate T002/T003 Cargo unit-result/delivery owners; add no collector or runner.
+Neither case nor fixture recording waits for downstream QC005.
+
 ### One prepared case
 
 The actual [T012 receiving task](https://github.com/dzackgarza/ai-review-ci/blob/5a2ac63a22e0989ebef470f6531dffe2d99e7642/specs/000-feedback-loop/tasks.md) and its
@@ -104,6 +150,9 @@ for a private Rust unit selector. The existing native reporter must show exactly
 one intended non-ignored case with its actual result and a consistent suite and
 process outcome. Zero selection, a different/multiple case, an ignored control,
 malformed/missing report or contradictory successful status is not acceptance.
+The same live normalizer records actual native case durations and outcomes in
+shared history from this first invocation; pure final report validation alone
+cannot establish that recording.
 The shared route preserves its repository lock, native output/status, interruption,
 canonical timing history and unchanged public process bound. It never runs
 `cargo test`, rebuilds/installs the harness or producer, or prepares dependencies.
@@ -145,7 +194,12 @@ native workflow/CI boundary, not manually through a public alias.
 The recipe binds the literal source/case pairs below to their prepared
 harnesses, verifies each expected executable digest/source/compiler tuple
 before invocation, and runs this native body under the released T002/T011
-private command owner and its actual preparation/CI budget:
+private command owner and its actual preparation/CI budget. Before this body,
+that existing owner registers the fresh native JSON capture with QC T012's same
+live observation interface/T002 reader and establishes the T001 case/fixture
+context. It retains its native launch, descriptors, wait/status and budget;
+no Cargo-side collector or additional launcher is inserted. This is the native
+body within that registered observation scope, followed by pure validation:
 
 ```sh
 CARGO_OBSERVATION_NATIVE_STATUS=0
@@ -165,7 +219,11 @@ status even on failure, then supplies those exact values to the second command.
 It does not use libtest `--logfile` as JSON. Both a failing native result and
 a failing shared validation fail this private acceptance; no pipeline/tee exit,
 empty report or stale prior report can replace the actual status. Validation
-launches nothing and receives no prepared-execution options. This is literal
+launches nothing, writes/replays no history and receives no prepared-execution
+options. The existing reader records dispatch and completed helper events while
+the native body runs, then actual terminal `exec_time`/outcome and the native
+status at the finite cut. Its asynchronous pending-history completion does not
+change the native caller's return boundary. This is literal
 private recipe wiring through existing commands, not a new Cargo test program.
 
 | Required private cases | Source / harness |
@@ -207,7 +265,7 @@ workflow-owned complete-unit commit. **Milestone:** `just test-ci` (private),
 with the actual native full-suite requirements. Normal `test-commit`/`test-push`
 continue their central scoped checks in addition to this product acceptance.
 
-Paths: justfile, README.md, tests/testsuite/utils/mod.rs, tests/testsuite/utils/ext.rs, src/compiler/job_queue/job_state.rs, src/compiler/job_queue/job.rs, src/compiler/job_queue/mod.rs, src/ops/cargo_compile/mod.rs, src/ops/cargo_test.rs, src/compiler/timings/mod.rs, src/compiler/custom_build.rs, src/util/log_message.rs, src/util/logger.rs, src/util/flock.rs, :(glob)src/ops/cargo_report/**, tests/testsuite/build_analysis.rs, tests/testsuite/timings.rs, tests/testsuite/build_script.rs, tests/testsuite/warning_override.rs, tests/testsuite/docscrape.rs, tests/testsuite/build.rs, tests/testsuite/test.rs, tests/testsuite/jobserver.rs, :(glob)records/timing/**
+Paths: justfile, README.md, crates/cargo-test-macro/src/lib.rs, crates/cargo-test-support/src/lib.rs, crates/cargo-test-support/src/paths.rs, tests/testsuite/utils/mod.rs, tests/testsuite/utils/ext.rs, src/compiler/job_queue/job_state.rs, src/compiler/job_queue/job.rs, src/compiler/job_queue/mod.rs, src/ops/cargo_compile/mod.rs, src/ops/cargo_test.rs, src/compiler/timings/mod.rs, src/compiler/custom_build.rs, src/util/log_message.rs, src/util/logger.rs, src/util/flock.rs, :(glob)src/ops/cargo_report/**, tests/testsuite/build_analysis.rs, tests/testsuite/timings.rs, tests/testsuite/build_script.rs, tests/testsuite/warning_override.rs, tests/testsuite/docscrape.rs, tests/testsuite/build.rs, tests/testsuite/test.rs, tests/testsuite/jobserver.rs, :(glob)records/timing/**
 
 This is one coupled implementation unit: fix the fixtures and actual native
 outcomes, complete the producer, then execute all required new native-event
@@ -230,7 +288,12 @@ stream or as a waiver of a native result.
   testsuite and existing process support. Wire the exact private preparation,
   shared focused delegation and complete fixed acceptance prescribed above;
   qualify the separately recorded driver/producer/harness identities and
-  compile-time channel/sandbox eligibility before using them. In this
+  compile-time channel/sandbox eligibility before using them. Implement the
+  first-invocation case/fixture attachments above at those existing macro/support
+  owners before C01 or any affected case is first executed. Prepare the harness
+  containing them; register its actual native JSON with the same shared reader
+  before both public focused and private native execution. No later QC005 or
+  final T004 result substitutes for these first-use observations. In this
   post-T172 private preparation, qualify and record the actual Make executable
   selected by native `make_exe()`, including path/version in this same test
   environment. It must execute before the five unchanged T004 jobserver
@@ -254,10 +317,19 @@ stream or as a waiver of a native result.
   **After:** CAS T172 and published QC000 T002/T011/T012.
   **Fixed checks:** C01 at
   `tests/testsuite/build_analysis.rs::observation_bootstrap_provenance`;
-  all other fixed case inputs are established before T002/T003.
+  all other fixed case inputs are established before T002/T003. Extend C01's
+  owned latch control: while the case still runs, the common reader must expose
+  its native dispatch and already-completed root/setup/nested observations under
+  the correct case. Only after termination compare normalized duration to the
+  exact native `exec_time`. Preserve setup-failure/unwind, expected nonzero
+  child versus passing assertion, spawn failure and missing-sink outcomes;
+  no record failure may become a native success or invented terminal. Check
+  actual cold/reused setup and helper-thread context propagation. T004's
+  concurrent cases must retain distinct case associations for the same helper.
   **Acceptance:** the exact source/compiler/process tuple and complete fixed
-  programs are reproducible. Native unit/per-test claims begin only after
-  the real producer is built. A channel-masqueraded command or synthetic
+  programs are reproducible. Native case/fixture evidence exists from the first
+  prepared-harness invocation; Cargo unit-result claims begin only after the
+  actual T002/T003 producer is built. A channel-masqueraded command or synthetic
   process duration is not the selected release proof.
 
 - [ ] T002 Implement complete native event production at the existing
@@ -377,8 +449,11 @@ stream or as a waiver of a native result.
   The explicit private fixed-set recipe and unchanged native/shared Rust suite
   gates must both pass; do not attribute that new enforcement to the baseline
   generic recipe. Invent no upstream recipe.
-  Record every actual setup/build/test/nested
-  computation through the shared published route.
+  Retain the T001 first-use attachments throughout the full qualification:
+  record actual setup/build/test/nested work in the same history, preserve
+  concurrent case and helper-thread association, and distinguish native child,
+  helper/assertion, case and recording outcomes. Native case durations must
+  match their source reporter fields; missing/interrupted work is not fabricated.
   **Acceptance:** the whole native observation contract passes together with
   unchanged native semantics. An outer wall-time, successful wrapper,
   fabricated event, scenario-fed answer or omitted failure cannot close the
@@ -408,7 +483,9 @@ report validator; `test-ci` remains the full milestone. The generic baseline
   the unpacked artifact explicitly using existing ProcessBuilder/test support;
   record that binary's digest and reject a rebuilt/substituted Cargo. The
   source and binary being released are the exact T004-qualified producer tuple;
-  record the current conformance-harness source separately. Prepare its native
+  record the current conformance-harness source separately. Retain its T001
+  case/fixture attachment and live shared registration for the actual C13
+  archive calls, with terminal native durations checked afterward. Prepare its native
   testsuite in a fresh consumer source/target/tmp root so the compiled
   `CARGO_TARGET_TMPDIR` actually names that consumer. Moving a producer harness
   or changing a runtime variable does not satisfy freshness. Standard harness
