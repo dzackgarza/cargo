@@ -84,7 +84,7 @@ A ProcessBuilder Run notice is not an observed operating-system exec
 timestamp. Keep dispatch, dirty native entry/return or unwind, actual process
 boundaries, queue receipt/policy and writer acknowledgment distinct. Retain
 process boundaries only from their actual native owner or the qualified T011
-kernel observer. Do not subtract observer overhead or relabel later receipt
+process observer. Do not subtract observer overhead or relabel later receipt
 as an earlier native execution boundary.
 
 At each native all-results boundary, preserve the raw result actually
@@ -173,7 +173,7 @@ rustup run nightly-2026-12-12 cargo build --locked --bin cargo
 
 The sole implementation, source-selection and native-qualification authority for
 this observer is [QC feature000 T011 research at its actual planning revision
-9f126387e6d1acdbff3eb7b139f97aaecee53fb6](https://github.com/dzackgarza/ai-review-ci/blob/9f126387e6d1acdbff3eb7b139f97aaecee53fb6/specs/000-feedback-loop/research.md#t011-shared-process-observation-before-native-bootstrap).
+5aacf4ee826cc2cceccc6a107bec31d72113f2d3](https://github.com/dzackgarza/ai-review-ci/blob/5aacf4ee826cc2cceccc6a107bec31d72113f2d3/specs/000-feedback-loop/research.md#t011-shared-process-observation-before-native-bootstrap).
 That committed design is not a claim that the producer is implemented or
 published. Cargo consumes its actual separately qualified release tuple; it
 neither implements another observer nor copies a second probe/reader policy.
@@ -184,24 +184,38 @@ Cargo's separate order is {completed CAS T172, published QC T002, complete QC
 T011} → Cargo T001–T004 → Cargo T005 → QC T005. Full QC T010 still retains every
 profile and producer obligation. Cargo publication never waits for its QC
 consumer, and moving the shared observer earlier does not move Cargo before
-CAS T172. The preceding accepted Cargo specification's wording that T011 itself
-is post-core must be reconciled at the subsequent native specification stage;
-the Cargo prerequisite and complete acceptance are unchanged.
+CAS T172. The Cargo prerequisite and complete original acceptance are unchanged.
 
 The released T002 interface supplies the acknowledged durable outer-command
 start, actual context, reader, single sink and ordinary durable publication.
-The complete T011 release supplies actual descendant creation, execution and
-terminal observations, kernel identities and monotonic clocks, exact executable
-and ordered argument/input identity, effective child-environment fingerprints,
-and the whole owned-tree finite cut. These inputs belong to each actual child;
-root arguments or environment are not evidence of the compiler/build-script
-inputs. Cargo's bootstrap consumes that interface unchanged, including its
-loss, unsupported-tuple, interrupted-start, observer/sink failure and complete
-drain rejection. Asynchronous descendant ingestion is not a per-child
-acknowledgment barrier, and arrival clocks do not replace native clocks.
+The complete T011 release supplies the actual root/descendant relationships,
+observed command/process intervals and native exit/signal outcomes through its
+published measurement semantics. Correlate the run, source revision, selected
+toolchain/environment and native input, cwd and ordered argv needed for the
+actual build comparison. Cargo's bootstrap consumes that interface unchanged,
+including interruption, unsupported-tuple, missing/truncated delivery,
+observer/sink failure and complete drain rejection. Asynchronous ingestion
+is not a per-child acknowledgment barrier, and later receipt times do not
+replace the captured observations. The later native Cargo unit entry/return
+and unwind clocks remain at their existing Rust owners; an outer or child
+process interval does not substitute for them.
 
-The supported kernel/build/BTF, observer binary/probe, reader and shared-interface
-tuple is prepared and qualified by the actual QC owner before use. Its cited
+For compiler/build-script comparisons, consume the declared actual child
+inputs rather than assuming the root environment is inherited unchanged.
+The QC producer supplies presence/value fingerprints for the selected build
+inputs, including OUT_DIR, HOST, TARGET, PROFILE, OPT_LEVEL, DEBUG, NUM_JOBS,
+CARGO_ENCODED_RUSTFLAGS, CARGO_CFG_*, CARGO_FEATURE_* and DEP_* where applicable.
+Unset and empty remain distinct. This is the selected build-comparison
+contract, not a requirement to retain or fingerprint an entire environment.
+Its measured process observations retain their published clock meanings;
+they cannot replace Cargo's native Rust entry/return/unwind timestamps.
+Preserve the original native launch OSError (including errno and filename),
+a real target exit, and observer failure as different outcomes, with unchanged
+native output and inherited descriptors. The shared QC owner qualifies this
+behavior and its private-channel closure; Cargo consumes the release.
+
+The supported Linux process-observer, reader and shared-interface tuple is
+prepared and qualified by the actual QC owner before use. Its cited
 primary-source comparison and fixed native controls select the standard
 observation facilities; Cargo adds no observer parser, process runner,
 privilege change or recording store. No focused check installs tools, prepares
