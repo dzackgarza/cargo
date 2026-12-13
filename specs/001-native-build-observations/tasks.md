@@ -6,13 +6,13 @@ and [dependency order](native-observations.dot).
 All implementation tasks below are unchecked. This planning contribution
 does not build, execute, install or publish a native producer.
 
-**Entry:** [cas-dsl T172](https://github.com/dzackgarza/cas-dsl/blob/main/specs/001-categorical-research-language/tasks.md#core-transport-gate)
-and the published [ai-review-ci000 T002](https://github.com/dzackgarza/ai-review-ci/blob/main/specs/000-feedback-loop/tasks.md)
+**Entry:** [cas-dsl T172](https://github.com/dzackgarza/cas-dsl/blob/75cc1460d60adcec746516592fb7342ccb143c7e/specs/001-categorical-research-language/tasks.md#core-transport-gate)
+and the published [ai-review-ci000 T002](https://github.com/dzackgarza/ai-review-ci/blob/5aa3003a798a3e0a1f3f3b40e4c50044805dc5c0/specs/000-feedback-loop/tasks.md)
 command/native-event recording contract and its separately published complete
 T011 Linux descendant-process adapter. T011 may be completed before CAS T172
 for the Lean receiver; this Cargo unit still requires both released producers
 and CAS T172, exactly as its accepted specification requires. The complete
-[QC000 T012](https://github.com/dzackgarza/ai-review-ci/blob/5a2ac63a22e0989ebef470f6531dffe2d99e7642/specs/000-feedback-loop/tasks.md) prepared-libtest capability is also required before the first
+[QC000 T012](https://github.com/dzackgarza/ai-review-ci/blob/5aa3003a798a3e0a1f3f3b40e4c50044805dc5c0/specs/000-feedback-loop/tasks.md) prepared-libtest capability is also required before the first
 Cargo focused consumer; it is a post-T172 shared release and does not depend
 on QC005 or this Cargo producer. The shared recorder is used before
 the first setup/bootstrap/check. The separate QC Rust-profile implementer
@@ -123,8 +123,8 @@ Neither case nor fixture recording waits for downstream QC005.
 
 ### One prepared case
 
-The actual [T012 receiving task](https://github.com/dzackgarza/ai-review-ci/blob/5a2ac63a22e0989ebef470f6531dffe2d99e7642/specs/000-feedback-loop/tasks.md) and its
-[canonical public contract](https://github.com/dzackgarza/ai-review-ci/blob/5a2ac63a22e0989ebef470f6531dffe2d99e7642/specs/002-qc-contract/spec.md)
+The actual [T012 receiving task](https://github.com/dzackgarza/ai-review-ci/blob/5aa3003a798a3e0a1f3f3b40e4c50044805dc5c0/specs/000-feedback-loop/tasks.md) and its
+[canonical public contract](https://github.com/dzackgarza/ai-review-ci/blob/5aa3003a798a3e0a1f3f3b40e4c50044805dc5c0/specs/002-qc-contract/spec.md)
 supply the planned shared command below. Their implementation/publication is
 still a prerequisite; the task-bearing source is not an implemented release. Its `--file` records
 the existing .rs source; libtest's exact full case name performs selection.
@@ -508,7 +508,7 @@ report validator; `test-ci` remains the full milestone. The generic baseline
   repeats the real C02/C03/C05/C06/C07 compiler/script/freshness/live-delivery/
   interruption cases on the archive.
   **Publication acceptance:** the immutable tested source/archive tuple is
-  usable by the separate [QC000 T005 implementer](https://github.com/dzackgarza/ai-review-ci/blob/main/specs/000-feedback-loop/tasks.md).
+  usable by the separate [QC000 T005 implementer](https://github.com/dzackgarza/ai-review-ci/blob/5aa3003a798a3e0a1f3f3b40e4c50044805dc5c0/specs/000-feedback-loop/tasks.md).
   Supply its exact native interface, version, compiler and checksums.
   This native release does not wait for that consuming task's completion.
   The consumer pins the released artifact and separately completes the

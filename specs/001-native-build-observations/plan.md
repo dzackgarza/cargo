@@ -92,7 +92,7 @@ actual compiled channel/flag behavior. Existing intentional channel regressions 
 the normal central Rust delegation and fixed private recipe bodies specified in tasks.md. The baseline
 generic _cargo-test alone enforces neither the mandatory selector set nor archive inputs. The complete
 unit's explicit private gate checks every named result, plus the full native suite and test-ci quality
-obligations. The actual [QC T012 task](https://github.com/dzackgarza/ai-review-ci/blob/5a2ac63a22e0989ebef470f6531dffe2d99e7642/specs/000-feedback-loop/tasks.md) supplies a mode that runs one literal case in the prepared current harness,
+obligations. The actual [QC T012 task](https://github.com/dzackgarza/ai-review-ci/blob/5aa3003a798a3e0a1f3f3b40e4c50044805dc5c0/specs/000-feedback-loop/tasks.md) supplies a mode that runs one literal case in the prepared current harness,
 with native result validation, shared recording and the unchanged focused bound. It performs no
 harness/producer build or installation. A case's intrinsic small fixture compilation is measured
 native behavior; build/install heavy cases and full qualification stay private. Reuse the same shared
