@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="603pt" height="476pt"
+ viewBox="0.00 0.00 602.50 476.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 472)">
+<title>NativeCargoObservations</title>
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-472 598.5,-472 598.5,4 -4,4"/>
+<g id="node1" class="node">
+<title>c172</title>
+<polygon fill="none" stroke="black" points="232,-396 35,-396 35,-360 232,-360 232,-396"/>
+<text text-anchor="middle" x="133.5" y="-374.3" font-family="Times,serif" font-size="14.00">CAS T172: complete core</text>
+</g>
+<g id="node4" class="node">
+<title>t1</title>
+<polygon fill="none" stroke="black" points="426,-324 129,-324 129,-288 426,-288 426,-324"/>
+<text text-anchor="middle" x="277.5" y="-302.3" font-family="Times,serif" font-size="14.00">Cargo T001: fixed inputs and bootstrap</text>
+</g>
+<g id="edge1" class="edge">
+<title>c172&#45;&gt;t1</title>
+<path fill="none" stroke="black" d="M168.73,-359.88C188.08,-350.47 212.27,-338.71 232.93,-328.67"/>
+<polygon fill="black" stroke="black" points="234.67,-331.71 242.14,-324.19 231.61,-325.41 234.67,-331.71"/>
+</g>
+<g id="node2" class="node">
+<title>q2</title>
+<polygon fill="none" stroke="black" points="562,-468 283,-468 283,-432 562,-432 562,-468"/>
+<text text-anchor="middle" x="422.5" y="-446.3" font-family="Times,serif" font-size="14.00">QC T002: command/native recording</text>
+</g>
+<g id="node3" class="node">
+<title>q11</title>
+<polygon fill="none" stroke="black" points="594.5,-396 250.5,-396 250.5,-360 594.5,-360 594.5,-396"/>
+<text text-anchor="middle" x="422.5" y="-374.3" font-family="Times,serif" font-size="14.00">QC T011: complete Linux descendant adapter</text>
+</g>
+<g id="edge2" class="edge">
+<title>q2&#45;&gt;q11</title>
+<path fill="none" stroke="black" d="M422.5,-431.7C422.5,-423.98 422.5,-414.71 422.5,-406.11"/>
+<polygon fill="black" stroke="black" points="426,-406.1 422.5,-396.1 419,-406.1 426,-406.1"/>
+</g>
+<g id="edge3" class="edge">
+<title>q11&#45;&gt;t1</title>
+<path fill="none" stroke="black" d="M387.03,-359.88C367.38,-350.39 342.78,-338.51 321.87,-328.42"/>
+<polygon fill="black" stroke="black" points="323.38,-325.26 312.86,-324.07 320.34,-331.57 323.38,-325.26"/>
+</g>
+<g id="node5" class="node">
+<title>t2</title>
+<polygon fill="none" stroke="black" points="251,-252 0,-252 0,-216 251,-216 251,-252"/>
+<text text-anchor="middle" x="125.5" y="-230.3" font-family="Times,serif" font-size="14.00">Cargo T002: native result events</text>
+</g>
+<g id="edge4" class="edge">
+<title>t1&#45;&gt;t2</title>
+<path fill="none" stroke="black" d="M240.32,-287.88C219.63,-278.35 193.7,-266.41 171.72,-256.28"/>
+<polygon fill="black" stroke="black" points="173.11,-253.07 162.56,-252.07 170.18,-259.43 173.11,-253.07"/>
+</g>
+<g id="node6" class="node">
+<title>t3</title>
+<polygon fill="none" stroke="black" points="589.5,-252 269.5,-252 269.5,-216 589.5,-216 589.5,-252"/>
+<text text-anchor="middle" x="429.5" y="-230.3" font-family="Times,serif" font-size="14.00">Cargo T003: checked delivery and identity</text>
+</g>
+<g id="edge5" class="edge">
+<title>t1&#45;&gt;t3</title>
+<path fill="none" stroke="black" d="M314.68,-287.88C335.37,-278.35 361.3,-266.41 383.28,-256.28"/>
+<polygon fill="black" stroke="black" points="384.82,-259.43 392.44,-252.07 381.89,-253.07 384.82,-259.43"/>
+</g>
+<g id="node7" class="node">
+<title>t4</title>
+<polygon fill="none" stroke="black" points="435,-180 120,-180 120,-144 435,-144 435,-180"/>
+<text text-anchor="middle" x="277.5" y="-158.3" font-family="Times,serif" font-size="14.00">Cargo T004: complete native qualification</text>
+</g>
+<g id="edge6" class="edge">
+<title>t2&#45;&gt;t4</title>
+<path fill="none" stroke="black" d="M162.68,-215.88C183.37,-206.35 209.3,-194.41 231.28,-184.28"/>
+<polygon fill="black" stroke="black" points="232.82,-187.43 240.44,-180.07 229.89,-181.07 232.82,-187.43"/>
+</g>
+<g id="edge7" class="edge">
+<title>t3&#45;&gt;t4</title>
+<path fill="none" stroke="black" d="M392.32,-215.88C371.63,-206.35 345.7,-194.41 323.72,-184.28"/>
+<polygon fill="black" stroke="black" points="325.11,-181.07 314.56,-180.07 322.18,-187.43 325.11,-181.07"/>
+</g>
+<g id="node8" class="node">
+<title>t5</title>
+<polygon fill="none" stroke="black" points="424,-108 131,-108 131,-72 424,-72 424,-108"/>
+<text text-anchor="middle" x="277.5" y="-86.3" font-family="Times,serif" font-size="14.00">Cargo T005: tested source and archive</text>
+</g>
+<g id="edge8" class="edge">
+<title>t4&#45;&gt;t5</title>
+<path fill="none" stroke="black" d="M277.5,-143.7C277.5,-135.98 277.5,-126.71 277.5,-118.11"/>
+<polygon fill="black" stroke="black" points="281,-118.1 277.5,-108.1 274,-118.1 281,-118.1"/>
+</g>
+<g id="node9" class="node">
+<title>q5</title>
+<polygon fill="none" stroke="black" points="429,-36 126,-36 126,0 429,0 429,-36"/>
+<text text-anchor="middle" x="277.5" y="-14.3" font-family="Times,serif" font-size="14.00">QC T005: actual Rust profile integration</text>
+</g>
+<g id="edge9" class="edge">
+<title>t5&#45;&gt;q5</title>
+<path fill="none" stroke="black" d="M277.5,-71.7C277.5,-63.98 277.5,-54.71 277.5,-46.11"/>
+<polygon fill="black" stroke="black" points="281,-46.1 277.5,-36.1 274,-46.1 281,-46.1"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,22 @@
+digraph NativeCargoObservations {
+  rankdir=TB;
+  node [shape=box];
+  c172 [label="CAS T172: complete core"];
+  q2 [label="QC T002: command/native recording"];
+  q11 [label="QC T011: complete Linux descendant adapter"];
+  t1 [label="Cargo T001: fixed inputs and bootstrap"];
+  t2 [label="Cargo T002: native result events"];
+  t3 [label="Cargo T003: checked delivery and identity"];
+  t4 [label="Cargo T004: complete native qualification"];
+  t5 [label="Cargo T005: tested source and archive"];
+  q5 [label="QC T005: actual Rust profile integration"];
+  c172 -> t1;
+  q2 -> q11;
+  q11 -> t1;
+  t1 -> t2;
+  t1 -> t3;
+  t2 -> t4;
+  t3 -> t4;
+  t4 -> t5;
+  t5 -> q5;
+}
