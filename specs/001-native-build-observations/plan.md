@@ -83,8 +83,12 @@ implement the complete producer before executing its new event assertions. The b
 actual command/process recording before this producer exists. This ordering avoids a circular
 requirement to use an unbuilt producer while retaining day-one evidence.
 
-T001 uses ordinary private native preparation and emitted compiler-artifact paths to bind the driver,
-producer, testsuite and library harness independently. Native cargo_bin! fixes a compile-time producer
+T001 uses ordinary-default Cargo features (http-transport-curl) for private producer and harness
+preparation. Ordinary `just test-ci` consumes the complete source-qualified central QC T012 native
+matrix, preserving every workspace/package feature row and shared quality check. No consumer flag,
+path/repository-label eligibility or local mode selects reduced checks; unqualified drift fails.
+Prepared libtest argv is unchanged. Emitted compiler-artifact paths independently bind the driver,
+producer, testsuite and library harness. Native cargo_bin! fixes a compile-time producer
 path; an outer Cargo/rustup choice does not redirect it. Required nightly eligibility and sandbox
 roots are also compiled into the harness. Genuine new conformance uses explicit Project::process
 paths, clears the private channel mask and RUSTC_BOOTSTRAP after native environment setup, and checks
@@ -92,7 +96,7 @@ actual compiled channel/flag behavior. Existing intentional channel regressions 
 the normal central Rust delegation and fixed private recipe bodies specified in tasks.md. The baseline
 generic _cargo-test alone enforces neither the mandatory selector set nor archive inputs. The complete
 unit's explicit private gate checks every named result, plus the full native suite and test-ci quality
-obligations. The actual [QC T012 task](https://github.com/dzackgarza/ai-review-ci/blob/5aa3003a798a3e0a1f3f3b40e4c50044805dc5c0/specs/000-feedback-loop/tasks.md) supplies a mode that runs one literal case in the prepared current harness,
+obligations. The actual [QC T012 task](https://github.com/dzackgarza/ai-review-ci/blob/b00993c863eca6a172d5da88dd3e5d0729c12d4c/specs/000-feedback-loop/tasks.md) supplies a mode that runs one literal case in the prepared current harness,
 with native result validation, shared recording and the unchanged focused bound. It performs no
 harness/producer build or installation. A case's intrinsic small fixture compilation is measured
 native behavior; build/install heavy cases and full qualification stay private. Reuse the same shared
@@ -141,7 +145,8 @@ work-release protocol or scheduler.
 ## Publication
 
 The fork-owned release packages T004's exact qualified source/binary, licenses, compiler/interface
-provenance and digests. Record the conformance-harness source separately; prepare it in the actual
+provenance, selected default/curl feature policy and digests. Record the conformance-harness source
+and matching feature policy separately; prepare it in the actual
 fresh consumer target/tmp root rather than moving a harness with an embedded producer sandbox. C13
 passes the verified archive path through existing Project::process/Execs and the same parameterized
 C02/C03/C05/C06/C07 bodies; default cargo_bin!/.cargo() cannot stand in for it. The private gate

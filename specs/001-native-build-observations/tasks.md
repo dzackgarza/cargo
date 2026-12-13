@@ -7,12 +7,12 @@ All implementation tasks below are unchecked. This planning contribution
 does not build, execute, install or publish a native producer.
 
 **Entry:** [cas-dsl T172](https://github.com/dzackgarza/cas-dsl/blob/75cc1460d60adcec746516592fb7342ccb143c7e/specs/001-categorical-research-language/tasks.md#core-transport-gate)
-and the published [ai-review-ci000 T002](https://github.com/dzackgarza/ai-review-ci/blob/5aa3003a798a3e0a1f3f3b40e4c50044805dc5c0/specs/000-feedback-loop/tasks.md)
+and the published [ai-review-ci000 T002](https://github.com/dzackgarza/ai-review-ci/blob/b00993c863eca6a172d5da88dd3e5d0729c12d4c/specs/000-feedback-loop/tasks.md)
 command/native-event recording contract and its separately published complete
 T011 Linux descendant-process adapter. T011 may be completed before CAS T172
 for the Lean receiver; this Cargo unit still requires both released producers
 and CAS T172, exactly as its accepted specification requires. The complete
-[QC000 T012](https://github.com/dzackgarza/ai-review-ci/blob/5aa3003a798a3e0a1f3f3b40e4c50044805dc5c0/specs/000-feedback-loop/tasks.md) prepared-libtest capability is also required before the first
+[QC000 T012](https://github.com/dzackgarza/ai-review-ci/blob/b00993c863eca6a172d5da88dd3e5d0729c12d4c/specs/000-feedback-loop/tasks.md) prepared-libtest capability is also required before the first
 Cargo focused consumer; it is a post-T172 shared release and does not depend
 on QC005 or this Cargo producer. The shared recorder is used before
 the first setup/bootstrap/check. The separate QC Rust-profile implementer
@@ -28,19 +28,67 @@ existing central profile and native task-boundary conventions, not a dispatcher,
 local recorder, copied test runner or new workflow. This is future implementation
 wiring; the present planning contribution uses its unchanged configured hook.
 
+### Supported native feature configuration
+
+The initial Cargo package uses ordinary defaults, whose declared transport is
+`http-transport-curl`. The pinned
+[manifest](https://github.com/dzackgarza/cargo/blob/7eba9fe95aa9abbde5f1b15cdb27cc7e7e8d6e4e/Cargo.toml)
+requires exactly one curl/reqwest transport for library use; enabling all package
+features is not this supported tuple. The actual
+[native CI](https://github.com/dzackgarza/cargo/blob/7eba9fe95aa9abbde5f1b15cdb27cc7e7e8d6e4e/.github/workflows/main.yml)
+uses default-feature `cargo test -p cargo` and
+`cargo clippy --workspace --all-targets --no-deps --keep-going` with
+`CARGO_BUILD_WARNINGS=deny`. Retain its complete native suite, workspace and
+package-specific feature jobs; this selected Cargo tuple does not replace them.
+
+Before shared Rust acceptance, T001 consumes the complete independent QC T012
+central compatibility release. Eligibility is established by its reviewed native
+source/compiler/feature/CI contract, never by a consumer flag, path, repository
+label or local mode. Ordinary `just test-ci` and the existing delegated
+test/Clippy/CI owners select the centrally qualified complete native matrix.
+There is no Cargo feature-policy export or caller override. Compatible ordinary
+callers retain their existing all-features checks; unqualified drift fails
+without silently falling back or skipping any check.
+
+For this pinned Cargo source, retain each actual native command and condition:
+
+| Native owner | Required native command and condition |
+| --- | --- |
+| Cargo package | `cargo test -p cargo` with ordinary default/curl features. |
+| Argfile regression | `cargo test -p cargo --test testsuite -- fix::` with `__CARGO_TEST_FORCE_ARGFILE=1`. |
+| Other workspace packages | `cargo test --workspace --exclude cargo --exclude benchsuite --exclude resolver-tests`. |
+| Nightly build-rs | `cargo test -p build-rs -F unstable` and `cargo test -p build-rs-test-lib -F unstable`, on the native nightly matrix. |
+| Bench/capture | `cargo test -p benchsuite --all-targets -- cargo`; `cargo check -p capture`. |
+| Schema | `cargo test -p cargo-util-schemas -p cargo-util-config -F unstable-schema`, on stable. |
+| Wasm schema | `cargo check -p cargo-util-schemas --all-features --target wasm32-unknown-unknown`, on the native prepared stable target. |
+| Resolver | `cargo test -p resolver-tests`, on stable. |
+| Build-std | Native nightly/rust-src `cargo build`, then `cargo test -p cargo --test build-std` with `CARGO_RUN_BUILD_STD_TESTS=1`. |
+| Clippy | `cargo clippy --workspace --all-targets --no-deps --keep-going`, on the native stable platform matrix with `CARGO_BUILD_WARNINGS=deny`, retaining the shared deny-warnings checks. |
+
+Preserve the actual native matrix's tools, target and platform conditions, public
+network/container controls, smoke tests, docs, MSRV, formatting and other checks;
+the table fixes feature-sensitive rows and is not a replacement for that full
+workflow. No reqwest or powerset leg is inferred from the mere availability of
+a manifest feature. Keep default/curl in the initial producer, testsuite/library
+harness, full qualification, archive and fresh C13 provenance, alongside exact
+source/compiler/profile/target/digests. A changed tuple requires its own complete
+central qualification. No Cargo dispatcher or prepared-libtest feature flag is
+introduced.
+
 ### Prepared identities and genuine native channel
 
 Private preparation uses the dated `nightly-2026-12-12` compiler from the accepted
 research, the exact source/lockfile/features/profile/target and ordinary Cargo
 build commands. Prepare the producer binary and both native harnesses:
-`cargo build --locked -p cargo --bin cargo --all-features`,
-`cargo test --locked -p cargo --all-features --test testsuite --no-run --message-format=json`
+`cargo build --locked -p cargo --bin cargo`,
+`cargo test --locked -p cargo --test testsuite --no-run --message-format=json`
 and the same preparation with `--lib` instead of `--test testsuite`.
 These are private preparation bodies under the recorded dated rustup selection;
 they are never hidden in a public focused command. The existing Cargo
 `compiler-artifact.executable` messages determine the actual executable paths.
 Record driver, built producer, testsuite harness and library harness separately,
-with their digests and actual source/compiler identities in the shared evidence.
+with their digests, actual source/compiler identities and resolved feature policy
+in the shared evidence.
 Do not discover a supposedly correct artifact by a `target/deps` glob.
 
 The native `cargo_bin!("cargo")` in both testsuite utility owners embeds
@@ -123,8 +171,8 @@ Neither case nor fixture recording waits for downstream QC005.
 
 ### One prepared case
 
-The actual [T012 receiving task](https://github.com/dzackgarza/ai-review-ci/blob/5aa3003a798a3e0a1f3f3b40e4c50044805dc5c0/specs/000-feedback-loop/tasks.md) and its
-[canonical public contract](https://github.com/dzackgarza/ai-review-ci/blob/5aa3003a798a3e0a1f3f3b40e4c50044805dc5c0/specs/002-qc-contract/spec.md)
+The actual [T012 receiving task](https://github.com/dzackgarza/ai-review-ci/blob/b00993c863eca6a172d5da88dd3e5d0729c12d4c/specs/000-feedback-loop/tasks.md) and its
+[canonical public contract](https://github.com/dzackgarza/ai-review-ci/blob/b00993c863eca6a172d5da88dd3e5d0729c12d4c/specs/002-qc-contract/spec.md)
 supply the planned shared command below. Their implementation/publication is
 still a prerequisite; the task-bearing source is not an implemented release. Its `--file` records
 the existing .rs source; libtest's exact full case name performs selection.
@@ -184,7 +232,9 @@ selector, the new library panic selector and all five T004 jobserver selectors
 on the qualified harness/producer tuple, using the same released shared native
 report validator and command-recording owner. The full applicable native suite
 and shared Rust quality checks remain required via the existing `_cargo-test` /
-`test-ci` owners. The generic `_cargo-test` recipe alone does not enforce this
+`test-ci` owners through the source-qualified central T012 compatibility release.
+Use ordinary `just test-ci`; preserve the complete native CI and its package-specific feature checks; neither
+a generic all-features invocation nor omission of a quality check is acceptance. The generic `_cargo-test` recipe alone does not enforce this
 fixed set, artifact identity or archive input. Literal required selectors and
 expected non-skipped outcomes are part of the executable private recipe, not
 an instruction to choose checks later. No unqualified full-suite green closes
@@ -286,8 +336,10 @@ stream or as a waiver of a native result.
   cache controls, native warning/docscrape/signal cases, expected/mismatched
   panic and compile_fail/no_run/merged doctest distinctions. Reuse the native
   testsuite and existing process support. Wire the exact private preparation,
-  shared focused delegation and complete fixed acceptance prescribed above;
-  qualify the separately recorded driver/producer/harness identities and
+  shared focused delegation and complete fixed acceptance prescribed above.
+  Declare the exact root justfile feature export before shared Rust gates and
+  qualify the default/curl source, producer and both harnesses without enabling
+  all package features. Qualify the separately recorded driver/producer/harness identities and
   compile-time channel/sandbox eligibility before using them. Implement the
   first-invocation case/fixture attachments above at those existing macro/support
   owners before C01 or any affected case is first executed. Prepare the harness
@@ -447,7 +499,8 @@ stream or as a waiver of a native result.
   on that same tuple through its private native task/milestone acceptance. No
   T001–T004 checkbox or commit closes before this entire qualification passes.
   The explicit private fixed-set recipe and unchanged native/shared Rust suite
-  gates must both pass; do not attribute that new enforcement to the baseline
+  gates must both pass under the declared default/curl policy, retaining every
+  original native CI/package-specific check. Do not attribute new enforcement to the baseline
   generic recipe. Invent no upstream recipe.
   Retain the T001 first-use attachments throughout the full qualification:
   record actual setup/build/test/nested work in the same history, preserve
@@ -482,8 +535,9 @@ report validator; `test-ci` remains the full milestone. The generic baseline
   credentials or approval. Before publication, run a fresh consumer against
   the unpacked artifact explicitly using existing ProcessBuilder/test support;
   record that binary's digest and reject a rebuilt/substituted Cargo. The
-  source and binary being released are the exact T004-qualified producer tuple;
-  record the current conformance-harness source separately. Retain its T001
+  source and binary being released are the exact T004-qualified producer tuple,
+  including the ordinary-default/curl feature policy, profile and target;
+  record the current conformance-harness source and matching feature policy separately. Retain its T001
   case/fixture attachment and live shared registration for the actual C13
   archive calls, with terminal native durations checked afterward. Prepare its native
   testsuite in a fresh consumer source/target/tmp root so the compiled
@@ -501,14 +555,14 @@ report validator; `test-ci` remains the full milestone. The generic baseline
   **After:** complete T001–T004 and their actual full unit acceptance.
   **Focused edit-loop check on the prepared artifact:** the table's exact
   `build_analysis::observation_release_identity` invocation checks the actual
-  archive/source/compiler/interface tuple and qualification, rejecting the
+  archive/source/compiler/feature/interface tuple and qualification, rejecting the
   substituted binary or stale tuple. It does not re-run the broad cases.
   **Mandatory pre-publication check:** C13,
   `tests/testsuite/build_analysis.rs::observation_release_consumer`,
   repeats the real C02/C03/C05/C06/C07 compiler/script/freshness/live-delivery/
   interruption cases on the archive.
   **Publication acceptance:** the immutable tested source/archive tuple is
-  usable by the separate [QC000 T005 implementer](https://github.com/dzackgarza/ai-review-ci/blob/5aa3003a798a3e0a1f3f3b40e4c50044805dc5c0/specs/000-feedback-loop/tasks.md).
+  usable by the separate [QC000 T005 implementer](https://github.com/dzackgarza/ai-review-ci/blob/b00993c863eca6a172d5da88dd3e5d0729c12d4c/specs/000-feedback-loop/tasks.md).
   Supply its exact native interface, version, compiler and checksums.
   This native release does not wait for that consuming task's completion.
   The consumer pins the released artifact and separately completes the
